@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ali | Developer Portfolio</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; }
+html { scroll-behavior:smooth; }
+body { background:#080d18; color:#e5eaf5; }
+nav {
+ display:flex; justify-content:space-between; align-items:center;
+ padding:22px 10%; background:#0b1424;
+ position:sticky; top:0; border-bottom:1px solid #1e304b;
+}
+.logo { color:#42a5ff; font-size:24px; font-weight:bold; }
+nav a { color:#aaa; text-decoration:none; margin-left:20px; }
+nav a:hover { color:#42a5ff; }
+.hero { min-height:80vh; display:flex; align-items:center; padding:60px 10%; }
+.hero-content { max-width:700px; }
+.tag { color:#42a5ff; margin-bottom:25px; }
+h1 { font-size:clamp(42px,7vw,75px); margin-bottom:20px; }
+h1 span { color:#42a5ff; }
+p { color:#aab7cc; line-height:1.8; }
+.btn {
+ display:inline-block; margin-top:25px; padding:13px 22px;
+ background:#258cf0; color:white; text-decoration:none; border-radius:8px;
+}
+section { padding:70px 10%; }
+h2 { font-size:32px; margin-bottom:30px; }
+h2 span { color:#42a5ff; }
+.grid {
+ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+ gap:20px;
+}
+.card {
+ background:#101a2b; border:1px solid #243650;
+ border-radius:12px; padding:25px; transition:.3s;
+}
+.card:hover { transform:translateY(-6px); border-color:#42a5ff; }
+.card h3 { color:#42a5ff; margin-bottom:12px; }
+footer {
+ text-align:center; padding:30px; border-top:1px solid #243650;
+ color:#718098;
+}
+@media(max-width:600px) {
+ nav, .hero { padding-left:6%; padding-right:6%; }
+ section { padding:60px 6%; }
+ nav a { margin-left:8px; font-size:12px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="logo">ALI.DEV</div>
+ <div>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+ </div>
+</nav>
+
+<header class="hero">
+ <div class="hero-content">
+  <div class="tag">✦ WELCOME TO MY PORTFOLIO</div>
+  <h1>Hi, I'm <span>Ali.</span><br>IT Enthusiast.</h1>
+  <p>
+   Exploring technology, building projects and turning
+   ideas into something useful. Welcome to my digital space!
+  </p>
+  <a class="btn" href="#projects">Explore My Projects →</a>
+ </div>
+</header>
+
+<section id="about">
+ <h2>About <span>Me.</span></h2>
+ <p>
+  Hello! I'm Ali, an IT student passionate about technology.
+  I enjoy exploring Linux, networking, IoT, cybersecurity
+  and cloud computing. Always learning something new!
+ </p>
+</section>
+
+<section id="skills">
+ <h2>My <span>Skills.</span></h2>
+ <div class="grid">
+  <div class="card"><h3>🐍 Python</h3><p>Programming and automation.</p></div>
+  <div class="card"><h3>🐧 Linux</h3><p>Linux systems and servers.</p></div>
+  <div class="card"><h3>🌐 Networking</h3><p>Network configuration.</p></div>
+  <div class="card"><h3>⚡ IoT</h3><p>ESP32 and smart systems.</p></div>
+  <div class="card"><h3>☁️ Cloud</h3><p>Cloud computing and AWS.</p></div>
+  <div class="card"><h3>🔐 Cybersecurity</h3><p>Security fundamentals.</p></div>
+ </div>
+</section>
+
+<section id="projects">
+ <h2>Featured <span>Projects.</span></h2>
+ <div class="grid">
+  <div class="card"><h3>Smart Home IoT</h3><p>ESP32-based smart home monitoring.</p></div>
+  <div class="card"><h3>Server Monitoring</h3><p>Prometheus, Grafana and Docker.</p></div>
+  <div class="card"><h3>Network Lab</h3><p>Networking and Linux experiments.</p></div>
+ </div>
+</section>
+
+<footer>© 2026 Ali.dev | Built with HTML & CSS</footer>
+
+</body>
+</html>
